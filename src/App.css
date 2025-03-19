@@ -1,16 +1,25 @@
 .App {
+  text-align: left;
+  background-color: rgb(231, 231, 231);
+  position: relative;
+  min-height: 98vh;
+}
+#content-wrap {
+  padding-bottom: 3.25rem;    /* Footer height */
+}
+
+.centrat {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.Formulari {
+  text-align: left;
+  background-color: rgb(226, 226, 226);
+  margin-bottom: 20
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.color-nav{
+  background-color: rgb(251, 252, 251)
 }
 
 .App-header {
@@ -28,11 +37,25 @@
   color: #61dafb;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.active {
+  height: 100%;
+align-items: center;
+font-weight: 800;
+display: flex;
+background-color: #fcb07d;;
 }
+
+.modal-90w{
+  width: 90vw;
+  max-width: 90vw;
+}
+
+.cell-novalorat {
+  font-weight: bold;
+  color:red;
+}
+
+.cell-valorat {
+  color:blue;
+}
+
