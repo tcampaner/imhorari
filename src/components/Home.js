@@ -254,7 +254,7 @@ export default function Home() {
                         <Col xs="10">
                             <Form.Group>
                                 <Form.Label align="right">Entrada</Form.Label>
-                                <Form.Control type="text" value={entrada} onChange={onChangeEntrada}  disabled={tipus==='Sortida' || !editable}/>
+                                <Form.Control type="text" value={entrada} onChange={onChangeEntrada}  disabled={tipus==='Sortida' || !editable || contexte.dadesLogin.cpersona==='TCS'}/>
                             </Form.Group>
                         </Col>
                         <Col xs="1"></Col>
@@ -265,7 +265,7 @@ export default function Home() {
                         <Col xs="10">
                             <Form.Group>
                                 <Form.Label align="right">Sortida</Form.Label>
-                                <Form.Control type="text" value={sortida} onChange={onChangeSortida} disabled={!editable} />
+                                <Form.Control type="text" value={sortida} onChange={onChangeSortida} disabled={!editable || contexte.dadesLogin.cpersona==='TCS'} />
                             </Form.Group>
                         </Col>
                         <Col xs="1"></Col>

@@ -1,7 +1,7 @@
 //export const URL_API="http://127.0.0.1/imweb/imapi/public";
 
 //export const URL_API="http://90.162.97.41/imapi/public";
-export const URL_API="http://84.77.11.9/imapi/public";
+export const URL_API="http://62.43.203.238/imapi/public";
 
 //export const URL_API="http://192.168.1.106/imapi/public";
 // export const URL_API="http://localhost:8080";
